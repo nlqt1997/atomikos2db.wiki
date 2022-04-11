@@ -63,7 +63,9 @@ Command notes:
 - \<path-to-log-foler>: Absolute path to a folder to save logs - your choice
 - \<orclpdb-service-name>: Service name of pluggable database, i.e. orclpdb1.localdomain, provided in tnsnames.ora in setup instruction page
 
-13. Done, create new connection under HR user and start learning. HR user has enough permission for the course, avoid using SYS user.
+13. One database done, now follow steps 9-12 for the second one. 
 
-14. If you want to remove HR user and its data run this SQL query:
+Notes: HR user has enough permission for the course, avoid using SYS user.
+
+If you want to remove HR user and its data run this SQL query:
 > DROP USER hr CASCADE;
